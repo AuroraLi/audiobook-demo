@@ -1,0 +1,6 @@
+Flask
+google-cloud-aiplatform
+google-cloud-texttospeech
+google-generativeai
+python-dotenv
+gunicorn

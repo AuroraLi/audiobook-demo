@@ -1,0 +1,464 @@
+ * Serving Flask app 'app'
+ * Debug mode: on
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+[33mPress CTRL+C to quit[0m
+ * Restarting with watchdog (inotify)
+ * Debugger is active!
+ * Debugger PIN: 105-857-740
+127.0.0.1 - - [25/Sep/2025 00:14:31] "POST /generate-audio HTTP/1.1" 200 -
+ * Detected change in '/home/admin_/audiobook-demo/app.py', reloading
+ * Detected change in '/home/admin_/audiobook-demo/app.py', reloading
+ * Detected change in '/home/admin_/audiobook-demo/app.py', reloading
+ * Restarting with watchdog (inotify)
+ * Debugger is active!
+ * Debugger PIN: 105-857-740
+127.0.0.1 - - [25/Sep/2025 00:14:45] "POST /generate-audio HTTP/1.1" 200 -
+ * Detected change in '/home/admin_/audiobook-demo/app.py', reloading
+ * Detected change in '/home/admin_/audiobook-demo/app.py', reloading
+ * Restarting with watchdog (inotify)
+ * Debugger is active!
+ * Debugger PIN: 105-857-740
+ * Detected change in '/home/admin_/audiobook-demo/app.py', reloading
+ * Detected change in '/home/admin_/audiobook-demo/app.py', reloading
+ * Detected change in '/home/admin_/audiobook-demo/app.py', reloading
+ * Restarting with watchdog (inotify)
+ * Debugger is active!
+ * Debugger PIN: 105-857-740
+ * Detected change in '/home/admin_/audiobook-demo/app.py', reloading
+ * Detected change in '/home/admin_/audiobook-demo/app.py', reloading
+ * Detected change in '/home/admin_/audiobook-demo/app.py', reloading
+ * Restarting with watchdog (inotify)
+ * Debugger is active!
+ * Debugger PIN: 105-857-740
+127.0.0.1 - - [25/Sep/2025 00:15:17] "POST /generate-audio HTTP/1.1" 200 -
+ * Detected change in '/home/admin_/audiobook-demo/app.py', reloading
+ * Detected change in '/home/admin_/audiobook-demo/app.py', reloading
+ * Detected change in '/home/admin_/audiobook-demo/app.py', reloading
+ * Restarting with watchdog (inotify)
+ * Debugger is active!
+ * Debugger PIN: 105-857-740
+127.0.0.1 - - [25/Sep/2025 00:15:33] "POST /generate-audio HTTP/1.1" 200 -
+127.0.0.1 - - [25/Sep/2025 00:17:42] "GET /?authuser=2 HTTP/1.1" 200 -
+127.0.0.1 - - [25/Sep/2025 00:17:42] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+127.0.0.1 - - [25/Sep/2025 00:18:45] "POST /generate-audio HTTP/1.1" 200 -
+127.0.0.1 - - [25/Sep/2025 00:18:46] "[35m[1mGET /static/output.mp3 HTTP/1.1[0m" 206 -
+127.0.0.1 - - [25/Sep/2025 00:18:46] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+127.0.0.1 - - [25/Sep/2025 00:18:46] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+ * Detected change in '/home/admin_/audiobook-demo/app.py', reloading
+ * Detected change in '/home/admin_/audiobook-demo/app.py', reloading
+ * Detected change in '/home/admin_/audiobook-demo/app.py', reloading
+ * Restarting with watchdog (inotify)
+ * Debugger is active!
+ * Debugger PIN: 105-857-740
+ * Detected change in '/home/admin_/audiobook-demo/app.py', reloading
+ * Detected change in '/home/admin_/audiobook-demo/app.py', reloading
+ * Detected change in '/home/admin_/audiobook-demo/app.py', reloading
+ * Restarting with watchdog (inotify)
+ * Debugger is active!
+ * Debugger PIN: 105-857-740
+127.0.0.1 - - [25/Sep/2025 00:45:47] "GET /?authuser=2 HTTP/1.1" 200 -
+127.0.0.1 - - [25/Sep/2025 00:46:06] "[35m[1mPOST /generate-audio HTTP/1.1[0m" 500 -
+127.0.0.1 - - [25/Sep/2025 00:46:33] "[35m[1mPOST /generate-audio HTTP/1.1[0m" 500 -
+127.0.0.1 - - [25/Sep/2025 00:46:48] "[35m[1mPOST /generate-audio HTTP/1.1[0m" 500 -
+ * Detected change in '/home/admin_/audiobook-demo/app.py', reloading
+ * Detected change in '/home/admin_/audiobook-demo/app.py', reloading
+ * Detected change in '/home/admin_/audiobook-demo/app.py', reloading
+ * Restarting with watchdog (inotify)
+ * Debugger is active!
+ * Debugger PIN: 105-857-740
+127.0.0.1 - - [25/Sep/2025 00:49:30] "POST /generate-audio HTTP/1.1" 200 -
+127.0.0.1 - - [25/Sep/2025 00:49:30] "[35m[1mGET /static/output.mp3 HTTP/1.1[0m" 206 -
+127.0.0.1 - - [25/Sep/2025 00:49:30] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+127.0.0.1 - - [25/Sep/2025 00:49:31] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+127.0.0.1 - - [25/Sep/2025 00:49:39] "POST /generate-audio HTTP/1.1" 200 -
+127.0.0.1 - - [25/Sep/2025 00:49:39] "[35m[1mGET /static/output.mp3 HTTP/1.1[0m" 206 -
+127.0.0.1 - - [25/Sep/2025 00:49:41] "[31m[1mGET /static/output.mp3 HTTP/1.1[0m" 416 -
+127.0.0.1 - - [25/Sep/2025 00:50:45] "GET /?authuser=2 HTTP/1.1" 200 -
+127.0.0.1 - - [25/Sep/2025 00:50:50] "GET /?authuser=2 HTTP/1.1" 200 -
+127.0.0.1 - - [25/Sep/2025 00:50:57] "GET /?authuser=2 HTTP/1.1" 200 -
+ * Detected change in '/home/admin_/audiobook-demo/app.py', reloading
+ * Detected change in '/home/admin_/audiobook-demo/app.py', reloading
+ * Detected change in '/home/admin_/audiobook-demo/app.py', reloading
+ * Restarting with watchdog (inotify)
+ * Debugger is active!
+ * Debugger PIN: 105-857-740
+ * Detected change in '/home/admin_/audiobook-demo/app.py', reloading
+ * Detected change in '/home/admin_/audiobook-demo/app.py', reloading
+ * Restarting with watchdog (inotify)
+ * Debugger is active!
+ * Debugger PIN: 105-857-740
+ * Detected change in '/home/admin_/audiobook-demo/app.py', reloading
+ * Detected change in '/home/admin_/audiobook-demo/app.py', reloading
+ * Detected change in '/home/admin_/audiobook-demo/app.py', reloading
+ * Restarting with watchdog (inotify)
+ * Debugger is active!
+ * Debugger PIN: 105-857-740
+127.0.0.1 - - [25/Sep/2025 01:02:05] "GET /?authuser=2 HTTP/1.1" 200 -
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage/__init__.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage/__init__.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage/gapic_version.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage/gapic_version.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage/gapic_version.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1/__init__.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1/gapic_version.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1/services/__init__.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1/services/generative_service/client.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1/services/generative_service/__init__.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1/services/generative_service/async_client.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1/services/generative_service/client.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1/services/generative_service/client.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1/services/generative_service/transports/rest_base.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1/services/generative_service/transports/base.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1/services/generative_service/transports/__init__.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1/services/generative_service/transports/grpc.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1/services/generative_service/transports/rest.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1/services/generative_service/transports/grpc_asyncio.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1/services/model_service/client.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1/services/model_service/pagers.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1/services/model_service/__init__.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1/services/model_service/async_client.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1/services/model_service/transports/rest_base.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1/services/model_service/transports/base.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1/services/model_service/transports/__init__.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1/services/model_service/transports/grpc.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1/services/model_service/transports/rest.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1/services/model_service/transports/grpc_asyncio.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1/types/__init__.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1/types/model_service.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1/types/safety.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1/types/citation.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1/types/content.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1/types/model.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1/types/generative_service.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1alpha/__init__.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1alpha/gapic_version.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1alpha/services/__init__.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1alpha/services/cache_service/client.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1alpha/services/cache_service/pagers.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1alpha/services/cache_service/__init__.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1alpha/services/cache_service/async_client.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1alpha/services/cache_service/transports/base.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1alpha/services/cache_service/transports/__init__.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1alpha/services/cache_service/transports/grpc.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1alpha/services/cache_service/transports/rest.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1alpha/services/cache_service/transports/grpc_asyncio.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1alpha/services/cache_service/transports/rest_base.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1alpha/services/cache_service/transports/rest_base.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1alpha/services/cache_service/transports/rest_base.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1alpha/services/discuss_service/client.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1alpha/services/discuss_service/__init__.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1alpha/services/discuss_service/async_client.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1alpha/services/discuss_service/transports/rest_base.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1alpha/services/discuss_service/transports/base.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1alpha/services/discuss_service/transports/__init__.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1alpha/services/discuss_service/transports/grpc.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1alpha/services/discuss_service/transports/rest.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1alpha/services/discuss_service/transports/grpc_asyncio.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1alpha/services/discuss_service/async_client.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1alpha/services/discuss_service/async_client.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1alpha/services/discuss_service/client.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1alpha/services/discuss_service/client.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1alpha/services/discuss_service/client.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1alpha/services/discuss_service/transports/rest_base.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1alpha/services/discuss_service/transports/base.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1alpha/services/discuss_service/transports/__init__.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1alpha/services/discuss_service/transports/grpc.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1alpha/services/discuss_service/transports/rest.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1alpha/services/discuss_service/transports/grpc_asyncio.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1alpha/services/file_service/client.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1alpha/services/file_service/pagers.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1alpha/services/file_service/__init__.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1alpha/services/file_service/async_client.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1alpha/services/file_service/transports/rest_base.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1alpha/services/file_service/transports/base.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1alpha/services/file_service/transports/__init__.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1alpha/services/file_service/transports/grpc.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1alpha/services/file_service/transports/rest.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1alpha/services/file_service/transports/grpc_asyncio.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1alpha/services/generative_service/client.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1alpha/services/generative_service/__init__.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1alpha/services/generative_service/async_client.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1alpha/services/generative_service/transports/rest_base.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1alpha/services/generative_service/transports/base.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1alpha/services/generative_service/transports/__init__.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1alpha/services/generative_service/transports/grpc.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1alpha/services/generative_service/transports/rest.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1alpha/services/generative_service/transports/grpc_asyncio.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1alpha/services/model_service/client.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1alpha/services/model_service/pagers.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1alpha/services/model_service/__init__.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1alpha/services/model_service/async_client.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1alpha/services/model_service/transports/rest_base.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1alpha/services/model_service/transports/base.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1alpha/services/model_service/transports/__init__.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1alpha/services/model_service/transports/grpc.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1alpha/services/model_service/transports/rest.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1alpha/services/model_service/transports/grpc_asyncio.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1alpha/services/permission_service/client.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1alpha/services/permission_service/pagers.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1alpha/services/permission_service/__init__.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1alpha/services/permission_service/async_client.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1alpha/services/permission_service/transports/rest_base.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1alpha/services/permission_service/transports/base.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1alpha/services/permission_service/transports/__init__.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1alpha/services/permission_service/transports/grpc.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1alpha/services/permission_service/transports/rest.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1alpha/services/permission_service/transports/grpc_asyncio.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1alpha/services/prediction_service/client.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1alpha/services/prediction_service/__init__.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1alpha/services/prediction_service/async_client.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1alpha/services/prediction_service/transports/rest_base.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1alpha/services/prediction_service/transports/base.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1alpha/services/prediction_service/transports/__init__.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1alpha/services/prediction_service/transports/grpc.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1alpha/services/prediction_service/transports/rest.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1alpha/services/prediction_service/transports/grpc_asyncio.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1alpha/services/retriever_service/client.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1alpha/services/retriever_service/pagers.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1alpha/services/retriever_service/__init__.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1alpha/services/retriever_service/async_client.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1alpha/services/retriever_service/transports/rest_base.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1alpha/services/retriever_service/transports/base.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1alpha/services/retriever_service/transports/__init__.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1alpha/services/retriever_service/transports/grpc.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1alpha/services/retriever_service/transports/rest.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1alpha/services/retriever_service/transports/grpc_asyncio.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1alpha/services/text_service/client.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1alpha/services/text_service/__init__.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1alpha/services/text_service/async_client.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1alpha/services/text_service/transports/rest_base.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1alpha/services/text_service/transports/base.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1alpha/services/text_service/transports/__init__.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1alpha/services/text_service/transports/grpc.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1alpha/services/text_service/transports/rest.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1alpha/services/text_service/transports/grpc_asyncio.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1alpha/types/file_service.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1alpha/types/retriever.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1alpha/types/tuned_model.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1alpha/types/permission_service.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1alpha/types/discuss_service.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1alpha/types/__init__.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1alpha/types/permission.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1alpha/types/model_service.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1alpha/types/safety.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1alpha/types/cached_content.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1alpha/types/citation.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1alpha/types/cache_service.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1alpha/types/content.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1alpha/types/text_service.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1alpha/types/model.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1alpha/types/generative_service.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1alpha/types/prediction_service.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1alpha/types/file.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1alpha/types/retriever_service.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta/__init__.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta/gapic_version.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta/types/file_service.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta/types/retriever.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta/types/tuned_model.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta/types/permission_service.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta/types/discuss_service.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta/types/__init__.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta/types/permission.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta/types/model_service.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta/types/safety.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta/types/cached_content.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta/types/citation.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta/types/cache_service.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta/types/content.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta/types/text_service.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta/types/model.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta/types/generative_service.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta/types/prediction_service.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta/types/file.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta/types/retriever_service.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta/services/__init__.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta/services/permission_service/client.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta/services/permission_service/pagers.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta/services/permission_service/__init__.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta/services/permission_service/async_client.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta/services/permission_service/transports/rest_base.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta/services/permission_service/transports/base.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta/services/permission_service/transports/__init__.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta/services/permission_service/transports/grpc.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta/services/permission_service/transports/rest.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta/services/permission_service/transports/grpc_asyncio.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta/services/text_service/client.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta/services/text_service/__init__.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta/services/text_service/async_client.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta/services/text_service/transports/rest_base.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta/services/text_service/transports/base.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta/services/text_service/transports/__init__.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta/services/text_service/transports/grpc.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta/services/text_service/transports/rest.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta/services/text_service/transports/grpc_asyncio.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta/services/model_service/client.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta/services/model_service/pagers.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta/services/model_service/__init__.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta/services/model_service/async_client.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta/services/model_service/transports/rest_base.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta/services/model_service/transports/base.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta/services/model_service/transports/__init__.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta/services/model_service/transports/grpc.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta/services/model_service/transports/rest.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta/services/model_service/transports/grpc_asyncio.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta/services/prediction_service/client.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta/services/prediction_service/__init__.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta/services/prediction_service/async_client.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta/services/prediction_service/transports/rest_base.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta/services/prediction_service/transports/base.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta/services/prediction_service/transports/__init__.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta/services/prediction_service/transports/grpc.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta/services/prediction_service/transports/rest.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta/services/prediction_service/transports/grpc_asyncio.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta/services/cache_service/client.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta/services/cache_service/pagers.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta/services/cache_service/__init__.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta/services/cache_service/async_client.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta/services/cache_service/transports/rest_base.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta/services/cache_service/transports/base.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta/services/cache_service/transports/__init__.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta/services/cache_service/transports/grpc.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta/services/cache_service/transports/rest.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta/services/cache_service/transports/grpc_asyncio.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta/services/discuss_service/client.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta/services/discuss_service/__init__.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta/services/discuss_service/async_client.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta/services/discuss_service/transports/rest_base.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta/services/discuss_service/transports/base.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta/services/discuss_service/transports/__init__.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta/services/discuss_service/transports/grpc.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta/services/discuss_service/transports/rest.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta/services/discuss_service/transports/grpc_asyncio.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta/services/retriever_service/client.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta/services/retriever_service/pagers.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta/services/retriever_service/__init__.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta/services/retriever_service/async_client.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta/services/retriever_service/transports/rest_base.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta/services/retriever_service/transports/base.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta/services/retriever_service/transports/__init__.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta/services/retriever_service/transports/grpc.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta/services/retriever_service/transports/rest.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta/services/retriever_service/transports/grpc_asyncio.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta/services/generative_service/client.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta/services/generative_service/__init__.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta/services/generative_service/async_client.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta/services/generative_service/transports/rest_base.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta/services/generative_service/transports/base.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta/services/generative_service/transports/__init__.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta/services/generative_service/transports/grpc.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta/services/generative_service/transports/rest.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta/services/generative_service/transports/grpc_asyncio.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta/services/file_service/client.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta/services/file_service/pagers.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta/services/file_service/__init__.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta/services/file_service/async_client.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta/services/file_service/transports/rest_base.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta/services/file_service/transports/base.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta/services/file_service/transports/__init__.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta/services/file_service/transports/grpc.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta/services/file_service/transports/rest.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta/services/file_service/transports/grpc_asyncio.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta2/__init__.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta2/gapic_version.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta2/types/discuss_service.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta2/types/__init__.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta2/types/model_service.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta2/types/safety.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta2/types/citation.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta2/types/text_service.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta2/types/model.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta2/services/__init__.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta2/services/text_service/client.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta2/services/text_service/__init__.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta2/services/text_service/async_client.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta2/services/text_service/transports/rest_base.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta2/services/text_service/transports/base.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta2/services/text_service/transports/__init__.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta2/services/text_service/transports/grpc.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta2/services/text_service/transports/rest.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta2/services/text_service/transports/grpc_asyncio.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta2/services/model_service/client.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta2/services/model_service/pagers.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta2/services/model_service/__init__.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta2/services/model_service/async_client.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta2/services/model_service/transports/rest_base.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta2/services/model_service/transports/base.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta2/services/model_service/transports/__init__.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta2/services/model_service/transports/grpc.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta2/services/model_service/transports/rest.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta2/services/model_service/transports/grpc_asyncio.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta2/services/discuss_service/client.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta2/services/discuss_service/__init__.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta2/services/discuss_service/async_client.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta2/services/discuss_service/transports/rest_base.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta2/services/discuss_service/transports/base.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta2/services/discuss_service/transports/__init__.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta2/services/discuss_service/transports/grpc.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta2/services/discuss_service/transports/rest.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta2/services/discuss_service/transports/grpc_asyncio.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta3/__init__.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta3/gapic_version.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta3/types/tuned_model.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta3/types/permission_service.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta3/types/discuss_service.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta3/types/__init__.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta3/types/permission.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta3/types/model_service.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta3/types/safety.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta3/types/citation.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta3/types/text_service.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta3/types/model.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta3/services/__init__.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta3/services/permission_service/client.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta3/services/permission_service/pagers.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta3/services/permission_service/__init__.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta3/services/permission_service/async_client.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta3/services/permission_service/transports/rest_base.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta3/services/permission_service/transports/base.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta3/services/permission_service/transports/__init__.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta3/services/permission_service/transports/grpc.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta3/services/permission_service/transports/rest.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta3/services/permission_service/transports/grpc_asyncio.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta3/services/text_service/client.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta3/services/text_service/__init__.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta3/services/text_service/async_client.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta3/services/text_service/transports/rest_base.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta3/services/text_service/transports/base.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta3/services/text_service/transports/__init__.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta3/services/text_service/transports/grpc.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta3/services/text_service/transports/rest.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta3/services/text_service/transports/grpc_asyncio.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta3/services/model_service/client.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta3/services/model_service/pagers.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta3/services/model_service/__init__.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta3/services/model_service/async_client.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta3/services/model_service/transports/rest_base.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta3/services/model_service/transports/base.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta3/services/model_service/transports/__init__.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta3/services/model_service/transports/grpc.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta3/services/model_service/transports/rest.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta3/services/model_service/transports/grpc_asyncio.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta3/services/discuss_service/client.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta3/services/discuss_service/__init__.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta3/services/discuss_service/async_client.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta3/services/discuss_service/transports/rest_base.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta3/services/discuss_service/transports/base.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta3/services/discuss_service/transports/__init__.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta3/services/discuss_service/transports/grpc.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta3/services/discuss_service/transports/rest.py', reloading
+ * Detected change in '/home/admin_/.local/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta3/services/discuss_service/transports/grpc_asyncio.py', reloading
+ * Restarting with watchdog (inotify)
+ * Debugger is active!
+ * Debugger PIN: 105-857-740
+ * Detected change in '/home/admin_/audiobook-demo/app.py', reloading
+ * Detected change in '/home/admin_/audiobook-demo/app.py', reloading
+ * Detected change in '/home/admin_/audiobook-demo/app.py', reloading
+ * Restarting with watchdog (inotify)
+Traceback (most recent call last):
+  File "/home/admin_/audiobook-demo/app.py", line 12, in <module>
+    genai.configure(api_key=os.environ["GEMINI_API_KEY"])
+                            ~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'GEMINI_API_KEY'

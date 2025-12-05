@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Audiobook Generator</title>
+</head>
+<body>
+    <h1>Audiobook Generator</h1>
+    <form id="audiobook-form">
+        <label for="text">Enter a chapter from a book:</label><br>
+        <textarea id="text" name="text" rows="10" cols="50"></textarea><br><br>
+        <button type="button" id="improve-text-btn">Generate Improvements</button>
+    </form>
+
+    <br>
+
+    <h2>Improved Text:</h2>
+    <div id="improved-text"></div>
+
+    <br>
+
+    <form id="audio-generation-form">
+        <label for="tone">Select an audio tone:</label>
+        <select id="tone" name="tone">
+            {% for voice in voices %}
+            <option value="{{ voice }}">{{ voice }}</option>
+            {% endfor %}
+        </select><br><br>
+        <button type="submit" id="submit-btn" disabled>Submit</button>
+    </form>
+
+    <br>
+
+    <audio id="audio-output" controls></audio>
+
+    <script>
+        document.getElementById('improve-text-btn').addEventListener('click', async function(event) {
+            event.preventDefault();
+
+            const text = document.getElementById('text').value;
+
+            const response = await fetch('/improve-text', {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json'
+                },
+                body: JSON.stringify({ text })
+            });
+
+            const data = await response.json();
+
+            if (data.improved_text) {
+                document.getElementById('improved-text').innerText = data.improved_text;
+                document.getElementById('submit-btn').disabled = false;
+            }
+        });
+
+        document.getElementById('audio-generation-form').addEventListener('submit', async function(event) {
+            event.preventDefault();
+
+            const improved_text = document.getElementById('improved-text').innerText;
+            const tone = document.getElementById('tone').value;
+
+            const response = await fetch('/generate-audio', {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json'
+                },
+                body: JSON.stringify({ text: improved_text, tone })
+            });
+
+            const data = await response.json();
+
+            if (data.audio_path) {
+                const audio = document.getElementById('audio-output');
+                audio.src = data.audio_path;
+                audio.play();
+            }
+        });
+    </script>
+</body>
+</html>
